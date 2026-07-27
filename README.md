@@ -71,7 +71,7 @@ automatically no prop drilling, no global store needed.
 
 ```bash
 # Clone the repository
-git clone https://github.com/Cristianco9/vue-sundial-player.git
+git clone https://github.com/primetek-africa/vue-sundial-player
 
 # Navigate into the project
 cd vue-sundial-player
